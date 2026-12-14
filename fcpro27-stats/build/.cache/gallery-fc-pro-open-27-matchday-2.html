@@ -1,0 +1,580 @@
+
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+    <script>
+(function (w, d) {
+    var GA_ID = 'G-0NYT88JVEX';
+    var TRUSTARC_DOMAIN = 'draft.fcpro.com';
+    var FUNCTIONAL_CATEGORY = 2;
+    var loaded = false;
+    w.dataLayer = w.dataLayer || [];
+    w.gtag = w.gtag || function () {};
+    function loadGtag() {
+        if (loaded) return;
+        loaded = true;
+        w.gtag = function () { w.dataLayer.push(arguments); };
+        var s = d.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+        d.head.appendChild(s);
+        w.gtag('js', new Date());
+        w.gtag('config', GA_ID, {
+            // EA's cookie retention policy allows a maximum of 365 days.
+            cookie_expires: 365 * 24 * 60 * 60
+        });
+    }
+    function hasFunctionalConsent() {
+        if (!w.truste || !w.truste.cma) return false;
+        try {
+            var cats = w.truste.cma.callApi('getConsentCategories', TRUSTARC_DOMAIN);
+            if (cats && cats.consent && cats.consent.indexOf) {
+                return cats.consent.indexOf(FUNCTIONAL_CATEGORY) !== -1;
+            }
+        } catch (e) {}
+        try {
+            var decision = w.truste.cma.callApi('getConsentDecision', TRUSTARC_DOMAIN);
+            if (decision && decision.source === 'asserted' && decision.consentDecision >= FUNCTIONAL_CATEGORY) {
+                return true;
+            }
+        } catch (e) {}
+        return false;
+    }
+    function checkAndLoad() {
+        if (hasFunctionalConsent()) loadGtag();
+    }
+    var poll = setInterval(function () {
+        if (loaded) {
+            clearInterval(poll);
+            return;
+        }
+        checkAndLoad();
+    }, 1000);
+    w.addEventListener('message', function () {
+        if (!loaded) checkAndLoad();
+    });
+    w.addEventListener('click', function () {
+        if (!loaded) setTimeout(checkAndLoad, 100);
+    }, true);
+})(window, document);
+</script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>FC Pro Open 27 Matchday 2 Draft Gallery - FC Pro Draft</title>
+    <meta name="description" content="Check out all your favorite FC Pros drafts!">
+    <meta name="keywords" content="FCPRO ">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="https://draftcdn.fcpro.com/frontend/site-images/site/favicon.png" type="image/x-icon" />
+    <link rel="shortcut icon" href="https://draftcdn.fcpro.com/frontend/site-images/site/favicon.png" type="image/x-icon" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="FC Pro Open 27 Matchday 2 Draft Gallery - FC Pro Draft" />
+    <meta property="og:url" content="https://draft.fcpro.com/fc-pro/fc-pro-open/fc-pro-open-27-matchday-2/draft-gallery/" />
+    <meta property="og:description" content="Check out all your favorite FC Pros drafts!" />
+    <meta property="og:site_name" content="FC Pro Draft" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="FC Pro Draft"/>
+    <meta name="twitter:description" content="Check out all your favorite FC Pros drafts!" />
+    <script>
+        window.fcproInitQueue = [];
+    </script>
+    <link rel="apple-touch-icon" href="https://draftcdn.fcpro.com/frontend/site-images/site/apple-touch-icon.png">
+    <meta property="og:image" content="https://draftcdn.fcpro.com/frontend/site-images/site/social-image.jpg" />
+    <link rel="stylesheet" href="https://draftcdn.fcpro.com/frontend/assets/vendor-ByalvTZd.css" />
+<script type="module" crossorigin="" src="https://draftcdn.fcpro.com/frontend/assets/apps-DIVDrDk9.js"></script>
+<link href="https://draftcdn.fcpro.com/frontend/assets/vendor-C_Qo9QFG.js" type="text/javascript" crossorigin="anonymous" rel="modulepreload" as="script" />
+    <link href="https://draftcdn.fcpro.com/frontend/assets/libsCss-B-lRGLKn.css" rel="stylesheet" />
+    <link href="https://draftcdn.fcpro.com/frontend/assets/mainCss-DPZalIxb.css" rel="stylesheet" />
+    <style>
+        .hero-page-intro__bg {
+            background-image: url(https://draftcdn.fcpro.com/frontend/site-images/hero/fcpro-hero-web.jpg);
+        }
+    </style>
+    <script src=//unpkg.com/@webcomponents/webcomponentsjs@2.2.7/webcomponents-loader.js></script>
+    <script>
+        window.nds = window.nds || {};
+        window.nds.componentUrlPrefix = '//pl.ea.com/release/4.68.11/elements/ea-elements.min.js'.substring(0, '//pl.ea.com/release/4.68.11/elements/ea-elements.min.js'.lastIndexOf('/') + 1);
+    </script>
+    <script type="module" src="//pl.ea.com/release/4.68.11/elements/ea-elements.min.js"></script>
+    <script nomodule defer src="//pl.ea.com/release/4.68.11/elements/ea-elements.min.js"></script>
+</head>
+<body>
+    <div id="fcpro-root-app"></div>
+    <div id="futgg-root-app"></div>
+    <div class="global-container">
+        <header class="global-header">
+    <div class="global-header__inner">
+        <div class="global-header__menu-trigger">
+            <a href="#" class="global-header__menu-trigger-link js-global-mega-menu__trigger" aria-label="Open Nav">
+                <span class="global-header__menu-trigger-icon global-header__menu-trigger-icon--is-closed">
+                    <svg class="svg-icon svg-icon--size-sm" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="#FFF" d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"></path></svg>
+                </span>
+                <span class="global-header__menu-trigger-icon global-header__menu-trigger-icon--is-opened">
+                    <svg class="svg-icon svg-icon--size-sm" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512"><path fill="#FFF" d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg>
+                </span>
+            </a>
+        </div>
+        <div class="global-header__logo">
+            <a class="global-header__logo-link" href="/">
+                <img class="global-header__logo-img d-block" src="https://draftcdn.fcpro.com/frontend/site-images/site/PNG/FC_Pro_Logo__200_.webp" alt="FC Pro Draft logo" width="120" height="120" />
+            </a>
+        </div>
+        <div class="global-header__center">
+            <div class="d-none d-lg-block h-100">
+                <nav class="global-nav">
+    <div class="global-nav__list">
+        <div class="global-nav__item ">
+            <a class="global-nav__link " href="/what-is-draft/">
+                What Is Draft?
+            </a>
+        </div>
+        <div class="global-nav__item ">
+            <a class="global-nav__link " href="/leagues/">
+                Leagues
+            </a>
+        </div>
+        <div class="global-nav__item ">
+            <a class="global-nav__link " href="/draft-gallery/">
+                Draft Gallery
+            </a>
+        </div>
+        <div class="global-nav__item">
+            <a class="global-nav__link" href="https://www.fcpro.com" target="_blank">
+                FC Pro
+            </a>
+        </div>
+        <div class="global-nav__item js-global-nav-app"></div>
+    </div>
+</nav>
+            </div>
+        </div>
+        <div class="global-header__extras">
+            <div class="global-header__user">
+                <div class="global-header__user-inner">
+                    <div class="js-user-menu-app">
+                        <div class="skeleton skeleton--wave" style="width: 32px;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="global-header__mega js-global-mega-menu__content d-none">
+        <div class="container h-100 py-4">
+            <nav class="global-mega-menu">
+    <div class="global-mega-menu__content">
+        <div class="global-mega-menu__user">
+            <div class="px-1 js-mobile-user-menu-app">
+                <div class="maxw-150px d-flex">
+                    <div class="pe-3">
+<div class="user-avatar">
+        <div class="user-avatar__avatar user-avatar__avatar--fallback" style="width: 32px; height: 32px;"></div>
+</div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="skeleton skeleton--wave"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="global-mega-menu__groups">
+            <div class="global-mega-menu__group">
+                <div class="global-mega-menu__group-header">
+                    FC Pro Draft
+                </div>
+                <ul class="global-mega-menu__nav">
+                    <li class="global-mega-menu__nav-item">
+                        <a class="global-mega-menu__nav-link" href="/">Home</a>
+                    </li>
+                    <li class="global-mega-menu__nav-item">
+                        <a class="global-mega-menu__nav-link" href="/what-is-draft/">What is Draft?</a>
+                    </li>
+                    <li class="global-mega-menu__nav-item">
+                        <a class="global-mega-menu__nav-link" href="/leagues/">Leagues</a>
+                    </li>
+                    <li class="global-mega-menu__nav-item">
+                        <a class="global-mega-menu__nav-link" href="/draft-gallery/">Draft Gallery</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="global-mega-menu__group">
+                <div class="global-mega-menu__group-header">
+                    FC Pro
+                </div>
+                <ul class="global-mega-menu__nav">
+                    <li class="global-mega-menu__nav-item">
+                        <a class="global-mega-menu__nav-link" href="#">FC Pro Site</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
+        </div>
+    </div>
+</header>
+        <main class="global-content ">
+    <div class="hero-page-intro">
+        <div class="hero-page-intro__bg">
+            <div class="hero-page-intro__overlay"></div>
+        </div>
+        <div class="hero-page-intro__primary">
+            <div class="hero-page-intro__content">
+                <div class="text-center pt-6 mx-auto" style="max-width: 720px;">
+                    <h1 class="mb-2 heading-oversized">Draft Gallery</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-content">
+        <div class="text-center">
+                <h2 class="content-heading">FC Pro Open 27 Matchday 2</h2>
+                <div class="row page-navigation">
+                    <div class="col-6">
+                        <a href="/fc-pro/fc-pro-open/fc-pro-open-27-matchday-2/draft-gallery/" class="page-navigation--tab active">Competitors</a>
+                    </div>
+                    <div class="col-6">
+                        <a href="/fc-pro/fc-pro-open/fc-pro-open-27-matchday-2/draft-gallery/?public" class="page-navigation--tab">Public</a>
+                    </div>
+                </div>
+                <a href="/squad/46c67ae7-ab4f-4450-b4c5-7628558e15f7/" style="display: inline-block; margin: 0 10px 10px 0;"><img src="http://draftcdn.fcpro.com/renders/squads/46c67ae7-ab4f-4450-b4c5-7628558e15f7/ea-social1_46c67ae7-ab4f-4450-b4c5-7628558e15f7-6dee19d24cbd98e88f40d97c242e30d9335e4f15535337d02dd31b5a84065c14.webp" style="max-width: 350px;"></a>
+                <a href="/squad/bb13c5e7-827d-43a8-b6e0-04f36746073d/" style="display: inline-block; margin: 0 10px 10px 0;"><img src="http://draftcdn.fcpro.com/renders/squads/bb13c5e7-827d-43a8-b6e0-04f36746073d/ea-social1_bb13c5e7-827d-43a8-b6e0-04f36746073d-1c70a63a55a07c9207be47c2f89ad97c1febd4ed21858a84db95dfa6b3cbfaa7.webp" style="max-width: 350px;"></a>
+                <a href="/squad/94a2ba19-3048-460e-919b-4255573af69c/" style="display: inline-block; margin: 0 10px 10px 0;"><img src="http://draftcdn.fcpro.com/renders/squads/94a2ba19-3048-460e-919b-4255573af69c/ea-social1_94a2ba19-3048-460e-919b-4255573af69c-4fa57e65b69a590a475c79da638e51eb16f0562906204e4ba67e346a3d961d28.webp" style="max-width: 350px;"></a>
+                <a href="/squad/97ca9bcb-c992-486b-9274-1d7838a3922e/" style="display: inline-block; margin: 0 10px 10px 0;"><img src="http://draftcdn.fcpro.com/renders/squads/97ca9bcb-c992-486b-9274-1d7838a3922e/ea-social1_97ca9bcb-c992-486b-9274-1d7838a3922e-cfeec56b8044b3b8094e046bac23b212dae19bbe4ecdb859ea0aacf29e638d14.webp" style="max-width: 350px;"></a>
+                <a href="/squad/3a7c7ee5-0b19-4059-8053-f241454aec76/" style="display: inline-block; margin: 0 10px 10px 0;"><img src="http://draftcdn.fcpro.com/renders/squads/3a7c7ee5-0b19-4059-8053-f241454aec76/ea-social1_3a7c7ee5-0b19-4059-8053-f241454aec76-c7d456a1a3d6a86c350ab8038887aa607f62a0d369c39044d9a5c00fbbc2971e.webp" style="max-width: 350px;"></a>
+                <a href="/squad/09f534e3-3b57-48d2-8c19-177c2da1e4b2/" style="display: inline-block; margin: 0 10px 10px 0;"><img src="http://draftcdn.fcpro.com/renders/squads/09f534e3-3b57-48d2-8c19-177c2da1e4b2/ea-social1_09f534e3-3b57-48d2-8c19-177c2da1e4b2-f5f13776582571532c6285ee138d61fef8585afe94e333c1e1a944a84f9401b7.webp" style="max-width: 350px;"></a>
+        </div>
+    </div>
+        </main>
+    </div>
+        <footer class="global-footer mt-6">
+    <div class="global-footer__inner">
+        <div class="global-footer__logo">
+            <img class="global-footer__logo-img" src="https://draftcdn.fcpro.com/frontend/site-images/site/SVG/EA_FC_Pro_Pitch_Green_RGB.svg" alt="" width="56" height="56">
+        </div>
+        <div class="global-footer__copyright">
+            Copyright © 2026 EA. All rights reserved.
+        </div>
+    </div>
+</footer>
+<ea-elements-loader elements="ea-network-footer, ea-network-legal, ea-link, ea-content-loader">
+</ea-elements-loader>
+<ea-network-footer
+    theme="dark"
+        logo-image="https://media.contentapi.ea.com/content/dam/eacom/en-us/common/ea-1-1b-medallion-mediumgray.png"
+        logo-tooltip=""
+        logo-link-url="https://www.ea.com"
+        logo-link-text="EA"
+        logo-link-tooltip="EA"
+    unresolved
+>
+        <img
+            src="https://media.contentapi.ea.com/content/dam/eacom/en-us/common/ea-1-1b-medallion-mediumgray.png"
+            alt=""
+            width="44"
+            height="44"
+        />
+            <ea-link
+                slot="link"
+                link-href="https://www.ea.com/en-us/games"
+                link-title="Browse Games"
+                link-text="Browse Games"
+                text-color="dark"
+                unresolved
+            >
+                <a
+                    href="https://www.ea.com/en-us/games"
+                    title="Browse Games"
+                >Browse Games</a>
+            </ea-link>
+            <ea-link
+                slot="link"
+                link-href="https://www.ea.com/en-us/news"
+                link-title="Latest News"
+                link-text="Latest News"
+                text-color="dark"
+                unresolved
+            >
+                <a
+                    href="https://www.ea.com/en-us/news"
+                    title="Latest News"
+                >Latest News</a>
+            </ea-link>
+            <ea-link
+                slot="link"
+                link-href="https://help.ea.com/en/"
+                link-title="Help Center"
+                link-text="Help Center"
+                text-color="dark"
+                unresolved
+            >
+                <a
+                    href="https://help.ea.com/en/"
+                    title="Help Center"
+                >Help Center</a>
+            </ea-link>
+            <ea-link
+                slot="link"
+                link-href="https://www.ea.com/en-us/forums"
+                link-title="EA Forums"
+                link-text="EA Forums"
+                text-color="dark"
+                unresolved
+            >
+                <a
+                    href="https://www.ea.com/en-us/forums"
+                    title="EA Forums"
+                >EA Forums</a>
+            </ea-link>
+            <ea-link
+                slot="link"
+                link-href="https://www.ea.com/en-us/about"
+                link-title="About Us"
+                link-text="About Us"
+                text-color="dark"
+                unresolved
+            >
+                <a
+                    href="https://www.ea.com/en-us/about"
+                    title="About Us"
+                >About Us</a>
+            </ea-link>
+            <ea-link
+                slot="link"
+                link-href="https://www.ea.com/en-us/careers"
+                link-title="Careers"
+                link-text="Careers"
+                text-color="dark"
+                unresolved
+            >
+                <a
+                    href="https://www.ea.com/en-us/careers"
+                    title="Careers"
+                >Careers</a>
+            </ea-link>
+    <ea-elements-loader elements="ea-regional-pricing-selector">
+</ea-elements-loader>
+<ea-regional-pricing-selector
+slot="regional-pricing-selector"
+theme="dark"
+label-text="Regional Pricing"
+unresolved
+    >
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="AT"
+    >Austria</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="BE"
+    >Belgium</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="BG"
+    >Bulgaria</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="HR"
+    >Croatia</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="CY"
+    >Cyprus</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="CZ"
+    >Czech Republic</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="DK"
+    >Denmark</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="EE"
+    >Estonia</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="FI"
+    >Finland</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="FR"
+    >France</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="DE"
+    >Germany</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="GR"
+    >Greece</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="HU"
+    >Hungary</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="IS"
+    >Iceland</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="IE"
+    >Ireland</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="IT"
+    >Italy</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="LV"
+    >Latvia</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="LI"
+    >Liechtenstein</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="LT"
+    >Lithuania</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="LU"
+    >Luxembourg</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="MT"
+    >Malta</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="NL"
+    >Netherlands</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="NO"
+    >Norway</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="PL"
+    >Poland</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="PT"
+    >Portugal</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="RO"
+    >Romania</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="SK"
+    >Slovakia</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="SL"
+    >Slovenia</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="ES"
+    >Spain</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="SE"
+    >Sweden</ea-regional-pricing-selector-option>
+    <ea-regional-pricing-selector-option
+    slot="regional-pricing-selector-option"
+    value="CH"
+    >Switzerland</ea-regional-pricing-selector-option>
+</ea-regional-pricing-selector>
+    <ea-network-legal
+        slot="network-legal"
+        copyright-text="© 2026 Electronic Arts Inc."
+        text-color="dark"
+        unresolved
+    >
+            <ea-link
+                slot="link"
+                link-href="http://www.ea.com/en-us/legal"
+                link-title="Legal &amp; Privacy"
+                link-text="Legal &amp; Privacy"
+                text-color="dark"
+                unresolved
+            >
+                <a
+                    href="http://www.ea.com/en-us/legal"
+                    title="Legal &amp; Privacy"
+                >Legal &amp; Privacy</a>
+            </ea-link>
+            <ea-link
+                slot="link"
+                link-href="http://www.ea.com/en-us/service-updates"
+                link-title="Online Service Updates"
+                link-text="Online Service Updates"
+                text-color="dark"
+                unresolved
+            >
+                <a
+                    href="http://www.ea.com/en-us/service-updates"
+                    title="Online Service Updates"
+                >Online Service Updates</a>
+            </ea-link>
+            <ea-link
+                slot="link"
+                link-href="https://www.ea.com/en-us/terms-of-service"
+                link-title="User Agreement"
+                link-text="User Agreement"
+                text-color="dark"
+                unresolved
+            >
+                <a
+                    href="https://www.ea.com/en-us/terms-of-service"
+                    title="User Agreement"
+                >User Agreement</a>
+            </ea-link>
+            <ea-link
+                slot="link"
+                link-href="https://www.ea.com/legal/privacy-and-cookie-policy"
+                link-title="Privacy &amp; Cookie Policy"
+                link-text="Privacy &amp; Cookie Policy"
+                text-color="dark"
+                unresolved
+            >
+                <a
+                    href="https://www.ea.com/legal/privacy-and-cookie-policy"
+                    title="Privacy &amp; Cookie Policy"
+                >Privacy &amp; Cookie Policy</a>
+            </ea-link>
+            <ea-link
+                slot="link"
+                link-href="https://www.ea.com/legal/privacy-and-cookie-policy#information-for-california-residents"
+                link-title="Notice at Collection"
+                link-text="Notice at Collection"
+                text-color="dark"
+                unresolved
+            >
+                <a
+                    href="https://www.ea.com/legal/privacy-and-cookie-policy#information-for-california-residents"
+                    title="Notice at Collection"
+                >Notice at Collection</a>
+            </ea-link>
+    </ea-network-legal>
+<ea-elements-loader elements="ea-truste">
+</ea-elements-loader>
+    <script id="ea-trustarc-script"
+            data-domain="ea.com"
+            src="https://www.ea.com/assets/truste.js"
+    ></script>
+<ea-truste
+    unresolved
+    slot="truste"
+        domain="ea.com"
+        multimedia-cookie-modal-enabled=""
+            multimedia-cookie-modal-title="Multimedia Player"
+            multimedia-cookie-modal-accept-button-text="Accept and Play Video"
+            multimedia-cookie-modal-watch-button-text="Watch on YouTube"
+>
+        <ea-text slot="multimedia-cookie-modal-text"><p>Optional Cookies, including those that support the Multimedia Player, are currently disabled based on Your Privacy Choices settings.&nbsp;</p>
+<p>Choose&nbsp;<b>Accept and Play Video</b>&nbsp;to enable the Multimedia Player, including its associated Cookies. This may involve the collection and sharing of your viewing information by YouTube for analytics and advertising purposes.</p>
+<p>You can also choose to watch the video on YouTube.</p>
+</ea-text>
+</ea-truste>
+</ea-network-footer>
+</body>
+</html>

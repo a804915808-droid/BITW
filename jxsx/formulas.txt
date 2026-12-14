@@ -1,0 +1,113 @@
+============================================================
+摩天轮门店福旅聚祥26.10月代销结算表.xlsx
+  item 3 no= 1 prod= 懒腰猫 qty= 2 price= 55 amt= '=C3*D3' cached 110
+  item 4 no= 2 prod= 温变懒腰猫（小） qty= 1 price= 65 amt= '=C4*D4' cached 65
+  TOTALROW 5 A= 合计 B= None C= None cached None D= None E= '=SUM(E3:E4)' cached 175
+  A1= '摩小星门店2026年9月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+摩天轮门店福旅聚祥26.4月代销结算表.xlsx
+  item 3 no= 1 prod= 小猫飘漆 qty= 1 price= '=VLOOKUP(B3,[1]福旅聚祥!$C$1:$E$17,3,FALSE)' amt= '=C3*D3' cached 35
+  TOTALROW 4 A= 合计 B= None C= None cached None D= None E= '=SUM(E3:E3)' cached 35
+  A1= '摩小星门店2026年4月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+摩天轮门店福旅聚祥26.5月代销结算表.xlsx
+  item 3 no= 1 prod= 坐猫 qty= 1 price= '=VLOOKUP(B3,[1]福旅聚祥!$C$1:$E$17,3,FALSE)' amt= '=C3*D3' cached 55
+  TOTALROW 4 A= 合计 B= None C= None cached None D= None E= '=SUM(E3:E3)' cached 55
+  A1= '摩小星门店2026年5月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+摩天轮门店福旅聚祥26.6月代销结算表.xlsx
+  item 3 no= 1 prod= 坐猫 qty= 1 price= '=VLOOKUP(B3,[1]福旅聚祥!$C$1:$E$17,3,FALSE)' amt= '=C3*D3' cached 55
+  item 4 no= 2 prod= 小猫飘漆 qty= 1 price= 35 amt= '=C4*D4' cached 35
+  item 5 no= 3 prod= 懒腰猫（小） qty= 1 price= 38 amt= '=C5*D5' cached 38
+  TOTALROW 6 A= 合计 B= None C= None cached None D= None E= '=SUM(E3:E5)' cached 128
+  A1= '摩小星门店2026年6月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+摩天轮门店福旅聚祥26.7月代销结算表.xlsx
+  item 3 no= 1 prod= 小猫飘漆 qty= 1 price= 35 amt= '=C3*D3' cached 35
+  TOTALROW 4 A= 合计 B= None C= None cached None D= None E= '=SUM(E3:E3)' cached 35
+  A1= '摩小星门店2026年7月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+摩天轮门店福旅聚祥26.8月代销结算表(1).xlsx
+  item 3 no= 1 prod= 温变小猫 qty= 1 price= 55 amt= '=C3*D3' cached 55
+  TOTALROW 4 A= 合计 B= None C= None cached None D= None E= '=SUM(E3:E3)' cached 55
+  A1= '摩小星门店2026年8月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+摩天轮门店福旅聚祥26.9月代销结算表.xlsx
+  item 3 no= 1 prod= 中狗 qty= 1 price= 55 amt= '=C3*D3' cached 55
+  TOTALROW 4 A= 合计 B= None C= None cached None D= None E= '=SUM(E3:E3)' cached 55
+  A1= '摩小星门店2026年9月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+瑶里门店福旅聚祥26-4月代销结算表.xlsx
+  item 3 no= 1 prod= 温变懒腰猫（小） qty= 1 price= '=VLOOKUP(B3,[1]福旅聚祥!$A$2:$D$35,4,FALSE)' amt= '=C3*D3' cached 65
+  item 4 no= 2 prod= 温变中猫 qty= 1 price= 95 amt= '=C4*D4' cached 95
+  item 5 no= 3 prod= 伸手猫 qty= 3 price= 35 amt= '=C5*D5' cached 105
+  item 6 no= 4 prod= 小猫飘漆 qty= 1 price= 35 amt= '=C6*D6' cached 35
+  item 7 no= 5 prod= 星座小猫飘漆 qty= 1 price= 48 amt= '=C7*D7' cached 48
+  TOTALROW 8 A= 合计 B= None C= 7 cached 7 D= None E= 348 cached 348
+  A1= '瑶里门店2026年4月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+瑶里门店福旅聚祥26-5月代销结算表.xlsx
+  item 3 no= 1 prod= 温变懒腰猫（小） qty= 2 price= '=VLOOKUP(B3,[1]福旅聚祥!$A$2:$D$35,4,FALSE)' amt= '=C3*D3' cached 130
+  item 4 no= 2 prod= 坐猫 qty= 1 price= 55 amt= '=C4*D4' cached 55
+  item 5 no= 3 prod= 小飞龙 qty= 1 price= 40 amt= '=C5*D5' cached 40
+  item 6 no= 4 prod= 星座小猫飘漆 qty= 1 price= 48 amt= '=C6*D6' cached 48
+  TOTALROW 7 A= 合计 B= None C= 5 cached 5 D= None E= '=SUM(E3:E6)' cached 273
+  A1= '瑶里门店2026年5月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+瑶里门店福旅聚祥26-6月代销结算表.xlsx
+  item 3 no= 1 prod= 温变坐猫 qty= 1 price= '=VLOOKUP(B3,[1]福旅聚祥!$A$2:$D$35,4,FALSE)' amt= '=C3*D3' cached 90
+  item 4 no= 2 prod= 小飞龙 qty= 1 price= 40 amt= '=C4*D4' cached 40
+  item 5 no= 3 prod= 小猫飘漆 qty= 1 price= 35 amt= '=C5*D5' cached 35
+  TOTALROW 6 A= 合计 B= None C= 3 cached 3 D= None E= '=SUM(E3:E5)' cached 165
+  A1= '瑶里门店2026年6月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+瑶里门店福旅聚祥26-7月代销结算表.xlsx
+  item 3 no= 1 prod= 温变小猫 qty= 1 price= 55 amt= '=C3*D3' cached 55
+  item 4 no= 2 prod= 温变坐猫 qty= 1 price= 90 amt= '=C4*D4' cached 90
+  item 5 no= 3 prod= 小飞龙 qty= 1 price= 40 amt= '=C5*D5' cached 40
+  item 6 no= 4 prod= 温变懒腰猫（小） qty= 2 price= 65 amt= '=C6*D6' cached 130
+  item 7 no= 5 prod= 小猫冰箱贴 qty= 1 price= 29 amt= '=C7*D7' cached 29
+  item 8 no= 6 prod= 懒腰猫 qty= 2 price= 55 amt= '=C8*D8' cached 110
+  item 9 no= 7 prod= 伸手猫 qty= 1 price= 35 amt= '=C9*D9' cached 35
+  item 10 no= 8 prod= 孙小圣 qty= 1 price= 85 amt= '=C10*D10' cached 85
+  TOTALROW 11 A= 合计 B= None C= '=SUM(C3:C10)' cached 10 D= None E= '=SUM(E3:E10)' cached 574
+  A1= '瑶里门店2026年7月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+瑶里门店福旅聚祥26-8月代销结算表.xlsx
+  item 3 no= 1 prod= 温变坐猫 qty= 1 price= 90 amt= '=C3*D3' cached 90
+  item 4 no= 2 prod= 中猫 qty= 1 price= 55 amt= '=C4*D4' cached 55
+  item 5 no= 3 prod= 抱抱龙（中） qty= 1 price= 55 amt= '=C5*D5' cached 55
+  item 6 no= 4 prod= 中狗 qty= 1 price= 55 amt= '=C6*D6' cached 55
+  item 7 no= 5 prod= 坐猫 qty= 1 price= 55 amt= '=C7*D7' cached 55
+  item 8 no= 6 prod= 温变懒腰猫（小） qty= 2 price= 65 amt= '=C8*D8' cached 130
+  item 9 no= 7 prod= 懒腰猫 qty= 2 price= 55 amt= '=C9*D9' cached 110
+  item 10 no= 8 prod= 小猫飘漆 qty= 1 price= 35 amt= '=C10*D10' cached 35
+  item 11 no= 9 prod= 小蟹钳 qty= 1 price= 24 amt= '=C11*D11' cached 24
+  TOTALROW 12 A= 合计 B= None C= '=SUM(C3:C11)' cached 11 D= None E= '=SUM(E3:E11)' cached 609
+  A1= '瑶里门店2026年8月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+袋走豫章门店福旅聚祥26年10月代销结算表.xlsx
+  item 3 no= 1 prod= 伸手猫 qty= 2 price= 35 amt= '=C3*D3' cached 70
+  item 4 no= 2 prod= 坐猫（中） qty= 1 price= 55 amt= '=C4*D4' cached 55
+  item 5 no= 3 prod= 懒腰猫（中） qty= 1 price= 55 amt= '=C5*D5' cached 55
+  item 6 no= 4 prod= 懒腰猫（小） qty= 1 price= 38 amt= '=C6*D6' cached 38
+  TOTALROW 7 A= 合计 B= None C= '=SUM(C3:C6)' cached 5 D= None E= '=SUM(E3:E6)' cached 218
+  A1= '袋走豫章门店2026年10月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+袋走豫章门店福旅聚祥26年5月代销结算表(1).xlsx
+  item 3 no= 1 prod= 伸手猫 qty= 1 price= 35 amt= '=C3*D3' cached 35
+  item 4 no= 2 prod= 趴趴猫 qty= 1 price= 39 amt= '=C4*D4' cached 39
+  item 5 no= 3 prod= 懒腰猫（小） qty= 1 price= 38 amt= '=C5*D5' cached 38
+  TOTALROW 6 A= 合计 B= None C= '=SUM(C3:C5)' cached 3 D= None E= '=SUM(E3:E5)' cached 112
+  A1= '袋走豫章门店2026年5月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+袋走豫章门店福旅聚祥26年6月代销结算表.xlsx
+  item 3 no= 1 prod= 坐猫（中） qty= 1 price= 55 amt= '=C3*D3' cached 55
+  item 4 no= 2 prod= 懒腰猫（小） qty= 1 price= 38 amt= '=C4*D4' cached 38
+  TOTALROW 5 A= 合计 B= None C= '=SUM(C3:C3)' cached 1 D= None E= '=SUM(E3:E3)' cached 55
+  A1= '袋走豫章门店2026年6月代销销售明细\n（福建福旅聚祥供应链有限公司）'
+============================================================
+袋走豫章门店福旅聚祥26年8月代销结算表.xlsx
+  item 3 no= 1 prod= 坐猫（中） qty= 1 price= 55 amt= '=C3*D3' cached 55
+  TOTALROW 4 A= 合计 B= None C= '=SUM(C3:C3)' cached 1 D= None E= '=SUM(E3:E3)' cached 55
+  A1= '袋走豫章门店2026年8月代销销售明细\n（福建福旅聚祥供应链有限公司）'

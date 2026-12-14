@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FC Pro 27 · 职业选手用卡统计</title>
+<meta name="description" content="FC Pro Open 27 职业选手阵容用卡统计，按比赛日期查看" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <div class="brand">
+      <span class="brand__mark">FC</span>
+      <div>
+        <h1>FC Pro 27 · 职业选手用卡统计</h1>
+        <p class="brand__sub">FC Pro Open 27 · 仅统计职业选手（Competitor）阵容</p>
+      </div>
+    </div>
+    <div class="stamp" id="stamp">数据加载中…</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section class="controls">
+    <div class="search">
+      <input id="search" type="search" placeholder="搜索球员名" autocomplete="off" />
+    </div>
+    <div class="filter-row">
+      <div class="chips" id="posChips"></div>
+      <select id="rarity" aria-label="卡种"></select>
+      <select id="sort" aria-label="排序">
+        <option value="count">按选用人数</option>
+        <option value="ovr">按总评</option>
+        <option value="name">按姓名</option>
+        <option value="starters">按首发人数</option>
+      </select>
+    </div>
+  </section>
+
+  <section>
+    <div class="result-head">
+      <h2 id="listTitle">球员榜</h2>
+      <span class="muted" id="listMeta"></span>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>没有匹配的球员，换个筛选条件试试。</div>
+  </section>
+
+  <footer class="foot">
+    <p>数据来源：draft.fcpro.com（阵容）· fut.gg（球员属性与卡图）。仅统计 Competitor 组职业选手提交的阵容，共 <span id="footTeams">12</span> 套。</p>
+    <p class="muted">页面为静态文件，可直接本地打开；重新运行抓取脚本即可刷新数据。</p>
+  </footer>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalName">
+    <button class="modal__close" data-close aria-label="关闭">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

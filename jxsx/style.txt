@@ -1,0 +1,78 @@
+sheet props: gridlines None orientation None paper None fitToWidth None margins 0.75 0.75 1.0 1.0
+print area  print titles None freeze None
+A1 '瑶里门店2026年7月代销销售明细\n（福建福旅聚祥供应链有限公司）' | font 微软雅黑 18.0  | align center None wrap | fill None None | border thin thin thin thin | fmt General
+B1 None | font 宋体 11.0  | align None None  | fill None None | border None None thin thin | fmt General
+C1 None | font 宋体 11.0  | align None None  | fill None None | border None None thin thin | fmt General
+D1 None | font 宋体 11.0  | align None None  | fill None None | border None None thin thin | fmt General
+E1 None | font 宋体 11.0  | align None None  | fill None None | border None thin thin thin | fmt General
+A2 '序号' | font 宋体 16.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+B2 '产品名称' | font 宋体 16.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+C2 '数量' | font 宋体 16.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+D2 '成本价' | font 宋体 16.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+E2 '结算金额' | font 宋体 16.0  | align center center  | fill None None | border thin thin thin thin | fmt 0.00_);[Red]\(0.00\)
+A3 1 | font 宋体 14.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+B3 '温变小猫' | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+C3 1 | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+D3 55 | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+E3 '=C3*D3' | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+A4 2 | font 宋体 14.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+B4 '温变坐猫' | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+C4 1 | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+D4 90 | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+E4 '=C4*D4' | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+A5 3 | font 宋体 14.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+B5 '小飞龙' | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+C5 1 | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+D5 40 | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+E5 '=C5*D5' | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+A6 4 | font 宋体 14.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+B6 '温变懒腰猫（小）' | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+C6 2 | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+D6 65 | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+E6 '=C6*D6' | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+A7 5 | font 宋体 14.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+B7 '小猫冰箱贴' | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+C7 1 | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+D7 29 | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+E7 '=C7*D7' | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+A8 6 | font 宋体 14.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+B8 '懒腰猫' | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+C8 2 | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+D8 55 | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+E8 '=C8*D8' | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+A9 7 | font 宋体 14.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+B9 '伸手猫' | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+C9 1 | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+D9 35 | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+E9 '=C9*D9' | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+A10 8 | font 宋体 14.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+B10 '孙小圣' | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+C10 1 | font 宋体 11.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+D10 85 | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+E10 '=C10*D10' | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+A11 '合计' | font 宋体 16.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+B11 None | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+C11 '=SUM(C3:C10)' | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+D11 None | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+E11 '=SUM(E3:E10)' | font 宋体 12.0  | align center center  | fill None None | border thin thin thin thin | fmt General
+A12 '上饶风景独好数创文创有限公司与福建福旅聚祥供应链有限公司签订的代销合同，\n根 | font 宋体 12.0  | align center center wrap | fill None None | border thin thin thin thin | fmt General
+B12 None | font 宋体 11.0  | align None None  | fill None None | border None None thin thin | fmt General
+C12 None | font 宋体 11.0  | align None None  | fill None None | border None None thin thin | fmt General
+D12 None | font 宋体 11.0  | align None None  | fill None None | border None None thin thin | fmt General
+E12 None | font 宋体 11.0  | align None None  | fill None None | border None thin thin thin | fmt General
+A13 '甲方盖章：' | font 宋体 12.0  | align left center wrap | fill None None | border thin thin thin thin | fmt General
+B13 None | font 宋体 11.0  | align None None  | fill None None | border None thin thin thin | fmt General
+C13 '乙方盖章：' | font 宋体 12.0  | align left center wrap | fill None None | border thin thin thin thin | fmt General
+D13 None | font 宋体 11.0  | align None None  | fill None None | border None None thin thin | fmt General
+E13 None | font 宋体 11.0  | align None None  | fill None None | border None thin thin thin | fmt General
+A14 '签字：' | font 宋体 12.0  | align left center wrap | fill None None | border thin thin thin thin | fmt General
+B14 None | font 宋体 11.0  | align None None  | fill None None | border None thin thin thin | fmt General
+C14 '签字：' | font 宋体 12.0  | align left center wrap | fill None None | border thin thin thin thin | fmt General
+D14 None | font 宋体 11.0  | align None None  | fill None None | border None None thin thin | fmt General
+E14 None | font 宋体 11.0  | align None None  | fill None None | border None thin thin thin | fmt General
+col widths {'B': (48.25, True), 'D': (9.875, True), 'E': (17.75, True)}
+sheetformat 9.0 13.5
+row2 height 20.25
+conditionals <openpyxl.formatting.formatting.ConditionalFormattingList object at 0x0000017650B277A0>
+data validations []
+page setup scale None fitToHeight None

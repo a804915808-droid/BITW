@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en" class="html--full-height">
+<head>
+    <script>
+(function (w, d) {
+    var GA_ID = 'G-0NYT88JVEX';
+    var TRUSTARC_DOMAIN = 'draft.fcpro.com';
+    var FUNCTIONAL_CATEGORY = 2;
+    var loaded = false;
+    w.dataLayer = w.dataLayer || [];
+    w.gtag = w.gtag || function () {};
+    function loadGtag() {
+        if (loaded) return;
+        loaded = true;
+        w.gtag = function () { w.dataLayer.push(arguments); };
+        var s = d.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+        d.head.appendChild(s);
+        w.gtag('js', new Date());
+        w.gtag('config', GA_ID, {
+            // EA's cookie retention policy allows a maximum of 365 days.
+            cookie_expires: 365 * 24 * 60 * 60
+        });
+    }
+    function hasFunctionalConsent() {
+        if (!w.truste || !w.truste.cma) return false;
+        try {
+            var cats = w.truste.cma.callApi('getConsentCategories', TRUSTARC_DOMAIN);
+            if (cats && cats.consent && cats.consent.indexOf) {
+                return cats.consent.indexOf(FUNCTIONAL_CATEGORY) !== -1;
+            }
+        } catch (e) {}
+        try {
+            var decision = w.truste.cma.callApi('getConsentDecision', TRUSTARC_DOMAIN);
+            if (decision && decision.source === 'asserted' && decision.consentDecision >= FUNCTIONAL_CATEGORY) {
+                return true;
+            }
+        } catch (e) {}
+        return false;
+    }
+    function checkAndLoad() {
+        if (hasFunctionalConsent()) loadGtag();
+    }
+    var poll = setInterval(function () {
+        if (loaded) {
+            clearInterval(poll);
+            return;
+        }
+        checkAndLoad();
+    }, 1000);
+    w.addEventListener('message', function () {
+        if (!loaded) checkAndLoad();
+    });
+    w.addEventListener('click', function () {
+        if (!loaded) setTimeout(checkAndLoad, 100);
+    }, true);
+})(window, document);
+</script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>FC Pro Open 27 Matchday 1 Squad - FC Pro Draft</title>
+    <meta name="description" content="Check out  on FCPRO!">
+    <meta name="keywords" content="FCPRO ">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="https://draftcdn.fcpro.com/frontend/site-images/site/favicon.png" type="image/x-icon" />
+    <link rel="shortcut icon" href="https://draftcdn.fcpro.com/frontend/site-images/site/favicon.png" type="image/x-icon" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="FC Pro Open 27 Matchday 1 Squad - FC Pro Draft" />
+    <meta property="og:url" content="https://draft.fcpro.com/squad/18abadcf-585a-4467-8a56-531eebe76c07/" />
+    <meta property="og:description" content="Check out  on FCPRO!" />
+    <meta property="og:site_name" content="FC Pro Draft" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="FC Pro Draft"/>
+    <meta name="twitter:description" content="Check out  on FCPRO!" />
+    <script>
+        window.fcproInitQueue = [];
+    </script>
+    <link rel="apple-touch-icon" href="https://draftcdn.fcpro.com/frontend/site-images/site/apple-touch-icon.png">
+    <meta property="og:image" content="https://draftcdn.fcpro.com/frontend/site-images/site/social-image.jpg" />
+    <link rel="stylesheet" href="https://draftcdn.fcpro.com/frontend/assets/vendor-ByalvTZd.css" />
+<script type="module" crossorigin="" src="https://draftcdn.fcpro.com/frontend/assets/apps-DIVDrDk9.js"></script>
+<link href="https://draftcdn.fcpro.com/frontend/assets/vendor-C_Qo9QFG.js" type="text/javascript" crossorigin="anonymous" rel="modulepreload" as="script" />
+    <link href="https://draftcdn.fcpro.com/frontend/assets/libsCss-B-lRGLKn.css" rel="stylesheet" />
+    <link href="https://draftcdn.fcpro.com/frontend/assets/mainCss-DPZalIxb.css" rel="stylesheet" />
+<style>
+    :root {
+        --global-header--padding-top: 0;
+    }
+</style>
+</head>
+<body>
+    <div id="fcpro-root-app"></div>
+    <div id="futgg-root-app"></div>
+    <div class="global-container">
+        <header class="global-header">
+    <div class="global-header__inner">
+        <div class="global-header__menu-trigger">
+            <a href="#" class="global-header__menu-trigger-link js-global-mega-menu__trigger" aria-label="Open Nav">
+                <span class="global-header__menu-trigger-icon global-header__menu-trigger-icon--is-closed">
+                    <svg class="svg-icon svg-icon--size-sm" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="#FFF" d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"></path></svg>
+                </span>
+                <span class="global-header__menu-trigger-icon global-header__menu-trigger-icon--is-opened">
+                    <svg class="svg-icon svg-icon--size-sm" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512"><path fill="#FFF" d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg>
+                </span>
+            </a>
+        </div>
+        <div class="global-header__logo">
+            <a class="global-header__logo-link" href="/">
+                <img class="global-header__logo-img d-block" src="https://draftcdn.fcpro.com/frontend/site-images/site/PNG/FC_Pro_Logo__200_.webp" alt="FC Pro Draft logo" width="120" height="120" />
+            </a>
+        </div>
+        <div class="global-header__center">
+            <div class="d-none d-lg-block h-100">
+                <nav class="global-nav">
+    <div class="global-nav__list">
+        <div class="global-nav__item ">
+            <a class="global-nav__link " href="/what-is-draft/">
+                What Is Draft?
+            </a>
+        </div>
+        <div class="global-nav__item ">
+            <a class="global-nav__link " href="/leagues/">
+                Leagues
+            </a>
+        </div>
+        <div class="global-nav__item ">
+            <a class="global-nav__link " href="/draft-gallery/">
+                Draft Gallery
+            </a>
+        </div>
+        <div class="global-nav__item">
+            <a class="global-nav__link" href="https://www.fcpro.com" target="_blank">
+                FC Pro
+            </a>
+        </div>
+        <div class="global-nav__item js-global-nav-app"></div>
+    </div>
+</nav>
+            </div>
+        </div>
+        <div class="global-header__extras">
+            <div class="global-header__user">
+                <div class="global-header__user-inner">
+                    <div class="js-user-menu-app">
+                        <div class="skeleton skeleton--wave" style="width: 32px;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="global-header__mega js-global-mega-menu__content d-none">
+        <div class="container h-100 py-4">
+            <nav class="global-mega-menu">
+    <div class="global-mega-menu__content">
+        <div class="global-mega-menu__user">
+            <div class="px-1 js-mobile-user-menu-app">
+                <div class="maxw-150px d-flex">
+                    <div class="pe-3">
+<div class="user-avatar">
+        <div class="user-avatar__avatar user-avatar__avatar--fallback" style="width: 32px; height: 32px;"></div>
+</div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="skeleton skeleton--wave"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="global-mega-menu__groups">
+            <div class="global-mega-menu__group">
+                <div class="global-mega-menu__group-header">
+                    FC Pro Draft
+                </div>
+                <ul class="global-mega-menu__nav">
+                    <li class="global-mega-menu__nav-item">
+                        <a class="global-mega-menu__nav-link" href="/">Home</a>
+                    </li>
+                    <li class="global-mega-menu__nav-item">
+                        <a class="global-mega-menu__nav-link" href="/what-is-draft/">What is Draft?</a>
+                    </li>
+                    <li class="global-mega-menu__nav-item">
+                        <a class="global-mega-menu__nav-link" href="/leagues/">Leagues</a>
+                    </li>
+                    <li class="global-mega-menu__nav-item">
+                        <a class="global-mega-menu__nav-link" href="/draft-gallery/">Draft Gallery</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="global-mega-menu__group">
+                <div class="global-mega-menu__group-header">
+                    FC Pro
+                </div>
+                <ul class="global-mega-menu__nav">
+                    <li class="global-mega-menu__nav-item">
+                        <a class="global-mega-menu__nav-link" href="#">FC Pro Site</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
+        </div>
+    </div>
+</header>
+        <main class="global-content ">
+    <div id="js-squad-builder-app" data-is-read-only="True" data-game-slug="27" data-squad-id="18abadcf-585a-4467-8a56-531eebe76c07" data-event-guid="JixPkzWAQw">
+        <div class="loading-placeholder" style="height: 30rem;">
+    <div class="loading-placeholder__content ">
+        <div class="loading-placeholder__icon ">
+                <svg class="svg-icon svg-icon--size-xl" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid">
+    <rect x="17.5" y="30" width="15" height="40" fill="#367a57">
+        <animate attributeName="y" repeatCount="indefinite" dur="1s" calcMode="spline" keyTimes="0;0.5;1" values="18;30;30" keySplines="0 0.5 0.5 1;0 0.5 0.5 1" begin="-0.2s"></animate>
+      <animate attributeName="height" repeatCount="indefinite" dur="1s" calcMode="spline" keyTimes="0;0.5;1" values="64;40;40" keySplines="0 0.5 0.5 1;0 0.5 0.5 1" begin="-0.2s" ></animate>
+    </rect>
+    <rect x="42.5" y="30" width="15" height="40" fill="#367a57">
+      <animate attributeName="y" repeatCount="indefinite" dur="1s" calcMode="spline" keyTimes="0;0.5;1" values="20.999999999999996;30;30" keySplines="0 0.5 0.5 1;0 0.5 0.5 1" begin="-0.1s" ></animate>
+      <animate attributeName="height" repeatCount="indefinite" dur="1s" calcMode="spline" keyTimes="0;0.5;1" values="58.00000000000001;40;40" keySplines="0 0.5 0.5 1;0 0.5 0.5 1" begin="-0.1s" ></animate>
+    </rect>
+    <rect x="67.5" y="30" width="15" height="40" fill="#367a57">
+      <animate attributeName="y" repeatCount="indefinite" dur="1s" calcMode="spline" keyTimes="0;0.5;1" values="20.999999999999996;30;30" keySplines="0 0.5 0.5 1;0 0.5 0.5 1" ></animate>
+      <animate attributeName="height" repeatCount="indefinite" dur="1s" calcMode="spline" keyTimes="0;0.5;1" values="58.00000000000001;40;40" keySplines="0 0.5 0.5 1;0 0.5 0.5 1" ></animate>
+    </rect>
+</svg>
+        </div>
+        <div class="loading-placeholder__text ">
+                Loading...
+        </div>
+    </div>
+</div>
+    </div>
+        </main>
+    </div>
+</body>
+</html>

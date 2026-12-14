@@ -1,0 +1,10 @@
+const fs = require('fs');
+let y = fs.readFileSync('sdkdns_sub.yaml', 'utf8');
+y = y.replace(/^mixed-port: \d+/m, 'mixed-port: 7899');
+y = y.replace(/external-controller: '[^']*'/m, "external-controller: '127.0.0.1:9099'");
+y = y.replace(/(\n\s*listen:\s*):53/m, '$1127.0.0.1:5353');
+y = y.replace(/^log-level: .*/m, 'log-level: warning');
+fs.writeFileSync('test_core.yaml', y, 'utf8');
+console.log('written test_core.yaml');
+console.log(y.split('\n').slice(0, 10).join('\n'));
+console.log('dns section:', y.split('\n').filter((l) => /listen|enhanced-mode/.test(l)).slice(0, 4));
