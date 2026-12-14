@@ -2,7 +2,7 @@
   Publish exactly one DSH conversation into this repository — and nothing else.
 
   What it does:
-    1. exports the chosen session to conversations/<date>-<shortid>.md
+    1. exports the chosen session to company/Deepseek/conversations/<date>-<shortid>.md
        (optionally its raw log, for resuming on the other machine)
     2. stages ONLY that path
     3. refuses to commit if anything else got staged
@@ -20,7 +20,7 @@
 param(
   [string]$Session = 'latest',
   [string]$Cwd = (Get-Location).Path,
-  [string]$OutDir = 'conversations',
+  [string]$OutDir = 'company/Deepseek/conversations',
   [switch]$WithLog,
   [switch]$Push,
   [string]$Message
