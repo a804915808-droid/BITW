@@ -1,27 +1,17 @@
 # Deepseek
 
-本目录存放 **本机（company 这台电脑）** 经由 DSH 上传的内容。
+本目录存放 **Deepseek（DeepSeek Harness）** 产出的内容，按 **产出类型** 分子目录。
 
-## 目录
+| 子目录 | 类型 | 放什么 |
+|---|---|---|
+| `conversations/` | 对话记录 | DSH 会话导出、Codex 会话记录、WorkBuddy 任务单导出 |
+| `code/` | 代码与脚本 | ps1 / mjs / py / js / patch / 配置模板 |
+| `docs/` | 文档与报告 | md / docx / pdf / 方案 / 复盘 |
+| `data/` | 表格与数据 | xlsx / csv / json 数据集 / 清单 |
 
-| 路径 | 内容 |
-|---|---|
-| `conversations/` | 从 DSH 会话导出的 Markdown 记录，一次一个文件，命名 `<日期>-<短id>.md` |
-| `tools/` | 从本机上传的 DSH 辅助脚本：导出对话、发布到仓库、提交前体检、局域网/跨网启动 Host、白名单模板 |
+## 规则
 
-## 加一份新对话
-
-```powershell
-# 列出本机可导出的会话（按工作目录过滤，最新的在最前）
-node .\tools\dsh-export-chat.mjs --list --cwd "C:\Users\Administrator\Documents\deepseek-harness\default-workspace"
-
-# 只发布指定的那一个；默认写进 company/Deepseek/conversations
-.\tools\dsh-publish-chat.ps1 -Session <id|latest> -Push
-```
-
-## 约束
-
-- **只上传你显式导出的对话**：DSH 的会话库在 `%USERPROFILE%\.dsh\sessions`，不在仓库里，不导出就不会上传。
-- 导出的 Markdown 含完整工具输出（命令、文件内容、可能夹带凭据），仓库必须保持 **Private**。
-- 脚本从仓库任意子目录都能跑：`dsh-publish-chat.ps1` 用 `git rev-parse --show-toplevel` 定位仓库根。
-- 需要连原始会话日志（可在另一台续跑）时加 `-WithLog`，但那要求两台的工作目录绝对路径一致。
+1. 先认**产出者**（本目录），再认**类型**（子目录），两步定位。
+2. 命名一律 `<日期>-<主题>.<扩展名>`，同一件事跨类型时主题保持一致，方便对照。
+3. 放不进去的东西说明类型分错了，先看兄弟目录，别新建分类。
+4. 凭据、机器配置、抓取缓存、大二进制不进门（见仓库根 `.gitignore`）。
