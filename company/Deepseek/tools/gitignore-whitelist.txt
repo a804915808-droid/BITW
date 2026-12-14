@@ -142,3 +142,6 @@ cookies.db
 # 对话导出：只有显式导出的会话才存在这些文件
 !conversations/*.md
 !conversations/*.session.v4.jsonl.zstd
+
+# DSH web host 运行时状态（含带 token 的启动 URL，绝不入库）
+.dsh-web/
