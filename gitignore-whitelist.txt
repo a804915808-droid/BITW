@@ -138,3 +138,7 @@ cookies.db
 #     git lfs install
 #     git lfs track "*.onnx" "*.mp4"
 #     git add .gitattributes
+
+# 对话导出：只有显式导出的会话才存在这些文件
+!conversations/*.md
+!conversations/*.session.v4.jsonl.zstd
