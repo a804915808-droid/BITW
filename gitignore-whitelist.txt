@@ -1,0 +1,140 @@
+# ═══════════════════════════════════════════════════════════════════════════════
+# 白名单式 .gitignore —— 默认全部忽略，只放行点名的内容。
+#
+# 用法：整份内容复制成仓库根目录的 .gitignore（或直接改名成 .gitignore）。
+# 适用：工作区里混着抓取物、截图、表格、临时探针，只想把"源码 + 文档 + 配置"
+#       放进仓库，其余一律不进。
+#
+# 关键语义（最容易踩）：
+#   .gitignore 只对「未跟踪」文件生效。已经提交过的文件不会因为加了规则而消失，
+#   必须先 git rm -r --cached . 把它们从索引里摘掉，再重新 add。
+#   命令：git rm -r --cached . && git add -A && git commit -m "switch to whitelist"
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# ── 1) 先全忽略 ───────────────────────────────────────────────────────────────
+*
+
+# ── 2) 让目录能进入（否则 git 无法下钻到里面的文件）──────────────────────────
+!*/
+
+# ── 3) 放行要跟踪的类型 ───────────────────────────────────────────────────────
+# 仓库自身的规则文件
+!.gitignore
+!.gitattributes
+!.gitmodules
+
+# 文档
+!*.md
+!*.txt
+!*.rst
+
+# 代码
+!*.py
+!*.ps1
+!*.cmd
+!*.bat
+!*.sh
+!*.js
+!*.mjs
+!*.cjs
+!*.ts
+!*.tsx
+!*.jsx
+!*.vue
+!*.go
+!*.rs
+!*.java
+!*.c
+!*.h
+
+# 前端 / 标记
+!*.html
+!*.css
+!*.scss
+
+# 配置与数据
+!*.yml
+!*.yaml
+!*.toml
+!*.ini
+!*.csv
+# json 默认**不**整类放行：抓取物普遍是 json，容易把仓库塞爆。
+# 确实要跟踪某类 json 时，按路径点名，或临时打开下面这行：
+#!*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!*.config.json
+!requirements.txt
+!pyproject.toml
+!pnpm-lock.yaml
+
+# Notebook
+!*.ipynb
+
+# ── 4) 再按目录/名称压回去（后面的规则覆盖前面的放行）────────────────────────
+# 抓取物、生成物、成批截图
+watchcase/crops/
+watchcase/download/
+fcpro27-stats/data/
+pdfpages/
+asar_out/
+out/
+tmp*.html
+test_*.html
+screen*.png
+md1_dom.txt
+share_page.html
+share_clean.html
+# 若你的 data/ 是抓取缓存而不是要版本化的小样例，取消下一行注释
+#data/
+
+# vendored 第三方代码：体积大、不是你的代码，绝不要进库
+watchcase/pylibs/
+**/pylibs/
+**/vendor/
+**/site-packages/
+
+# 订阅/凭据类探针脚本（文件名或目录名二者任一命中即可）
+save_sub.js
+sub_*.js
+sub/
+subs/
+
+# 含凭据的 yaml/json：订阅、节点、客户端备份 —— yaml 被上面 !*.yaml 放行了，
+# 必须在这里逐个压回去，否则 *_sub.yaml 会直接进库
+*_sub.yaml
+*sub_*.yaml
+*_patched.yaml
+*_core.yaml
+*.backup.yaml
+*backup*.yaml
+profiles.backup.yaml
+*vortex*.json
+cookies.db
+
+# 运行时与第三方
+**/__pycache__/
+**/node_modules/
+**/site-packages/
+.venv/
+*.pyc
+*.log
+
+# 凭据形态，任何目录都拦
+*.pem
+*.key
+*.pfx
+*.p12
+.env
+.env.*
+.credentials*
+*.credentials*
+
+# ── 5) 体积闸门 ───────────────────────────────────────────────────────────────
+# .gitignore 没有"按大小过滤"。单文件超过 5MB 的，靠提交前人工闸门：
+#     .\git-audit.ps1 -MaxMB 5
+# 确实需要版本化的大二进制（模型、音视频、数据集）走 Git LFS：
+#     git lfs install
+#     git lfs track "*.onnx" "*.mp4"
+#     git add .gitattributes

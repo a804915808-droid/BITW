@@ -1,0 +1,2 @@
+[1202/164116.475:ERROR:third_party\crashpad\crashpad\client\crashpad_client_win.cc:457] OpenProcess: 拒绝访问。 (0x5)
+[1202/164116.507:ERROR:chrome\app\chrome_main.cc:321] Multiple targets are not supported in headless mode.
