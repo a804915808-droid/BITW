@@ -1,0 +1,53 @@
+--- a/smoke_translation.py
++++ b/smoke_translation.py
+@@ -7 +7 @@
+-result=translate_batch(cues,[],ProcessRunner(threading.Event()),{'translation_timeout':120,'codex_model':'gpt-5.5'},root)
++result=translate_batch(cues,[],ProcessRunner(threading.Event()),{'translation_timeout':120,'codex_model':'gpt-6.3-astra'},root)
+--- a/store.py
++++ b/store.py
+@@ -12 +12 @@
+- 'device':'cpu','quality':'standard','batch_size':30,'chunk_seconds':120,'codex_model':'gpt-5.5',
++ 'device':'cpu','quality':'standard','batch_size':30,'chunk_seconds':120,'codex_model':'gpt-6.3-astra',
+--- a/translator.py
++++ b/translator.py
+@@ -383,0 +384,24 @@
++def _desktop_codex():
++    """Find the installed Codex package without pinning its release number."""
++    if os.name != "nt":
++        return None
++    import winreg
++    key = r"Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\Repository\Packages"
++    root = Path(os.environ.get("ProgramW6432") or os.environ["ProgramFiles"]) / "WindowsApps"
++    versions = []
++    try:
++        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, key) as packages:
++            for i in range(winreg.QueryInfoKey(packages)[0]):
++                name = winreg.EnumKey(packages, i)
++                match = re.fullmatch(r"OpenAI\.Codex_(\d+\.\d+\.\d+\.\d+)_x64__2p2nqsd0c76g0", name)
++                if match:
++                    versions.append((tuple(map(int, match[1].split("."))), name))
++    except OSError:
++        return None
++    for _, name in sorted(versions, reverse=True):
++        exe = root / name / "app" / "resources" / "codex.exe"
++        if exe.is_file():
++            return exe
++    return None
++
++
+@@ -410,0 +435,5 @@
++
++        if config.get("codex_model") == "gpt-6.3-astra":
++            desktop = _desktop_codex()
++            if desktop:
++                candidates.append(desktop)
+--- a/使用说明.md
++++ b/使用说明.md
+@@ -18 +18 @@
+-本机已经实测 Codex 的 gpt-5.5 可以通过当前 ChatGPT 登录完成翻译，程序默认使用它；不修改你的全局 Codex 模型配置。程序会只给翻译子进程沿用已开启的 Windows HTTP 代理。
++字幕翻译默认使用 gpt-6.3-astra，可在工作台设置中更改。此设置只影响工作台，不修改全局 Codex 配置。程序会只给翻译子进程沿用已开启的 Windows HTTP 代理。
+--- a/data/queue.json
++++ b/data/queue.json
+@@ -182 +182 @@
+-    "codex_model": "gpt-5.6-sol"
++    "codex_model": "gpt-6.3-astra"
