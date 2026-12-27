@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>微信群记录 · 离线保存</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;color:#16363a;font:16px/1.65 "Microsoft YaHei",sans-serif}main{max-width:940px;margin:auto;padding:32px 18px}h1{margin:4px 0;font-size:27px}small{color:#466566}section{background:white;border:1px solid #dbe6e5;border-radius:14px;padding:20px;margin:16px 0}button,select,textarea{font:inherit;border:1px solid #aec6c6;border-radius:8px;padding:9px 13px;background:white;color:inherit}button{cursor:pointer}button:hover{border-color:#008672}button.primary{background:#00695a;color:white}button:disabled{opacity:.45;cursor:default}textarea{width:100%;min-height:150px;display:block;margin:12px 0;resize:vertical}textarea:focus{outline:3px solid #a1e0ce}.row{display:flex;flex-wrap:wrap;align-items:center;gap:9px}#log{color:#075e51;font-weight:bold;margin-top:10px}#groups button[aria-pressed=true]{background:#d9f6ed;border-color:#008672}#name{font-size:19px;font-weight:bold}#preview{background:#f8fafb;min-height:200px}p{margin:8px 0}aside{padding:12px;background:#fff3d9;border-radius:8px;color:#784110}
+</style>
+<main><small>本机处理　 /　 无网络请求　 /　 仅接收手动粘贴的文字</small>
+<h1>微信群记录保存为 TXT</h1>
+<p>在微信里选中消息并复制。切回本页，选群后在下方白框内右键粘贴。核对内容再加入该群。</p>
+<aside>请在关闭或刷新前下载 TXT。页面不保留历史，下载文件是明文，请妥善保存。</aside>
+<section><div id="groups" class="row"></div></section>
+<section><div class="row"><span id="name"></span><small id="count"></small></div>
+<textarea id="draft" spellcheck="false" autocomplete="off" placeholder="只在这里粘贴。支持分批加入，保留原有文字、时间和换行。"></textarea>
+<div class="row"><select id="order" aria-label="加入位置"><option value="before">这批较早，放在开头</option><option value="after">这批较晚，放在末尾</option></select><button class="primary" id="add">加入当前群</button><button id="undo">撤回上次加入</button></div>
+<div id="log" role="status"></div>
+<textarea id="preview" readonly placeholder="已加入的记录会显示在这里，可滚动核对。"></textarea>
+<div class="row"><button class="primary" id="save">下载当前群 TXT</button><button id="all">合并下载所有已加入的群</button></div></section>
+<small>只保存粘贴的文本，不补写人名、日期或图片内容。请自行选取 2026 年的消息。重复批次会提示，部分重叠的内容会原样保留。闽清群暂用截图中可见的名称。</small></main>
+<script>
+const el=id=>document.getElementById(id);
+const groups=['工美年货节活动群','社区地推工作组','2026闽清十八坂集（群名截断）','419闽超活动摆摊','海创会执行群','中洲岛摆摊'].map(name=>({name,parts:[],draft:'',edits:[],saved:false}));
+let g=groups[0];
+function body(x){return x.parts.join('\n\n')}
+function format(x){return '【'+x.name+'】\n\n'+body(x)}
+function render(msg=''){
+ el('groups').replaceChildren();
+ for(const x of groups){
+  const b=document.createElement('button');b.textContent=x.name+' · '+x.parts.length;
+  b.setAttribute('aria-pressed',String(x===g));
+  b.onclick=()=>{g.draft=el('draft').value;g=x;el('draft').value=g.draft;render()};el('groups').append(b)
+ }
+ el('name').textContent=g.name;el('preview').value=body(g);
+ el('count').textContent=g.parts.length+' 批 / '+body(g).length+' 字符';
+ el('undo').disabled=!g.edits.length;el('save').disabled=!g.parts.length;
+ el('all').disabled=!groups.some(x=>x.parts.length);el('log').textContent=msg
+}
+el('draft').oninput=()=>{g.draft=el('draft').value;el('log').textContent=g.draft?'这批尚未加入，请核对群名和正文。':''};
+el('add').onclick=()=>{
+ const s=el('draft').value;
+ if(!s.trim())return render('没有可保存的文字。请检查微信是否复制了纯文本。');
+ if(g.parts.includes(s)&&!confirm('已有完全相同的批次，仍要再次加入吗？'))return;
+ const before=el('order').value==='before';if(before)g.parts.unshift(s);else g.parts.push(s);
+ g.edits.push(before);g.saved=false;g.draft=el('draft').value='';render('已加入 '+g.name+'，请在关闭前下载。')
+};
+el('undo').onclick=()=>{
+ if(!g.edits.length)return;
+ if(el('draft').value.trim())return render('请先处理白框里尚未加入的文字。');
+ g.draft=el('draft').value=g.edits.pop()?g.parts.shift():g.parts.pop();g.saved=false;render('上次加入的内容已移回白框。')
+};
+function save(xs,name){
+ if(xs.some(x=>x.draft.trim()))return render('有尚未加入的文字，请先加入或清空。');
+ const file=new Blob(['\uFEFF',xs.map(format).join('\n\n--------------------\n\n').replace(/\r?\n/g,'\r\n')],{type:'text/plain;charset=utf-8'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=name+'.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+ xs.forEach(x=>x.saved=true);render('已请求下载 '+name+'.txt，请确认文件已保存。')
+}
+el('save').onclick=()=>save([g],g.name);
+el('all').onclick=()=>save(groups.filter(x=>x.parts.length||x.draft.trim()),'福州惠民卡群聊记录');
+window.onbeforeunload=e=>{if(groups.some(x=>x.draft.trim()||(!x.saved&&x.parts.length))){e.preventDefault();e.returnValue=''}};
+render()
+</script></html>
